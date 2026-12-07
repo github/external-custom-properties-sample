@@ -21,8 +21,8 @@
     "node": ">=24"
   },
   "dependencies": {
-    "dotenv": "^18.0.9",
-    "octokit": "^5.0.5"
+    "dotenv": "^18.0.10",
+    "octokit": "^5.0.7"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
